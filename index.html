@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+    <meta name="description" content="Classic Snake Game - Play the timeless arcade game. Use arrow keys or touch controls to guide your snake and eat food to grow!" />
+    <meta name="theme-color" content="#0d0d0d" />
+    <title>Snake Game - Classic Arcade</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <main>
+        <section class="game-area" aria-label="Snake game area">
+        <header class="hud" role="status" aria-live="polite">
+            <div class="info"><strong>High Score:</strong> <span id="high-score">0</span></div>
+            <div class="info"><strong>Score:</strong> <span id="score">0</span></div>
+            <div class="info"><strong>Time:</strong> <span id="time">00:00</span></div>
+        </header>
+
+        <div class="board" id="board" aria-label="Snake game board" tabindex="0"></div>
+
+        <div class="controls hidden" id="controls" aria-hidden="true">
+            <button class="ctrl-btn up" aria-label="Up">▲</button>
+            <div class="ctrl-row">
+            <button class="ctrl-btn left" aria-label="Left">◀</button>
+            <button class="ctrl-btn down" aria-label="Down">▼</button>
+            <button class="ctrl-btn right" aria-label="Right">▶</button>
+            </div>
+        </div>
+        </section>
+
+        <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-panel start-game" id="start-panel">
+            <h2 id="modal-title">🐍 Snake Game</h2>
+            <p>Use arrow keys (or on-screen controls) to play. Eat food to grow — avoid walls & yourself.</p>
+            <button class="btn btn-start" id="start-button" aria-label="Start the game">Start Game</button>
+        </div>
+
+        <div class="modal-panel game-over hidden" id="gameover-panel">
+            <h2 id="gameover-title">Game Over!</h2>
+            <div class="final-score">Score: <span id="final-score">0</span></div>
+            <button class="btn btn-restart" id="restart-button" aria-label="Play again">Play Again</button>
+        </div>
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
